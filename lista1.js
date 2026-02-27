@@ -13,7 +13,10 @@ let números=6
 let triplo=números*3
 console.log(triplo)
 //-criar um programa que mostre duas notas e calcule a média 
-let nota=
+let nota=10
+let nota2=20
+let media=(nota+nota2)/2
+console.log(medio)
 //Criar um programa para converter metros em centimetros 
 //Criar um programa para mostrar o antecessor e o sucessor de um número 
 //Criar um programa que mostre a área de um retângulo
